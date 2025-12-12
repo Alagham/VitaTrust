@@ -38,11 +38,11 @@ export function Signup() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-1 flex items-center justify-center p-4">
+    <div className="min-h-screen bg-white flex items-center justify-center p-4">
       <div className="w-full max-w-md">
         <Link
           to="/"
-          className="inline-flex items-center gap-2 text-white mb-8 hover:opacity-80 transition-opacity"
+          className="inline-flex items-center gap-2 text-[#25b187] mb-8 hover:opacity-80 transition-opacity"
         >
           <ArrowLeft className="w-4 h-4" strokeWidth={2} />
           <span>Back to Home</span>
@@ -51,7 +51,7 @@ export function Signup() {
         <Card className="bg-card text-card-foreground border-0 shadow-2xl">
           <CardHeader className="text-center">
             <div className="flex items-center justify-center mb-4">
-              <div className="w-16 h-16 rounded-2xl bg-gradient-1 flex items-center justify-center">
+              <div className="w-16 h-16 rounded-2xl bg-[#1a818b] flex items-center justify-center">
                 <Heart className="w-10 h-10 text-white" strokeWidth={2} />
               </div>
             </div>
@@ -133,19 +133,21 @@ export function Signup() {
                 />
               </div>
 
-              <div className="p-4 bg-primary/10 rounded-lg border border-primary/20">
+              {/* Terms Section */}
+              <div className="p-4 bg-[#e9f7f2] rounded-lg border border-[#ccefe4]">
                 <div className="flex items-start gap-3">
-                  <CheckCircle className="w-5 h-5 text-primary mt-0.5 flex-shrink-0" strokeWidth={2} />
+                  <CheckCircle className="w-5 h-5 text-[#2eb48b] mt-0.5 flex-shrink-0" strokeWidth={2} />
                   <p className="text-xs text-foreground">
-                    By creating an account, you agree to our Terms of Service and Privacy Policy.
+                    By creating an account, you agree to our Terms of Service and Privacy Policy. <br />
                     Your data will be encrypted and secured on blockchain.
                   </p>
                 </div>
               </div>
 
+              {/* Submit Button */}
               <Button
                 type="submit"
-                className="w-full bg-primary text-primary-foreground hover:bg-primary/90 hover:text-primary-foreground"
+                className="w-full bg-[#25b187] text-white hover:bg-[#1d8f6f] transition-colors"
               >
                 Create Account
               </Button>
@@ -155,7 +157,7 @@ export function Signup() {
 
             <p className="text-center text-sm text-muted-foreground">
               Already have an account?{' '}
-              <Link to="/login" className="text-primary hover:underline font-medium">
+              <Link to="/login" className="text-[#25b187] hover:underline font-medium">
                 Sign in
               </Link>
             </p>
